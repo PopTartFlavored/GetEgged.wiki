@@ -1,10 +1,63 @@
-Permissions List
-- getegged.get - Allows use of /getegged get
-- getegged.animal.\<MOB> - Allows capturing of animal <MOB>s
-- getegged.animal.* - Allows capturing of all animal mobs
-- getegged.monster.\<MOB> - Allows capturing of monster <MOB>s
-- getegged.monster.* - Allows capturing of all monster mobs
-- getegged.golem.<MOB> - Allows capturing of golem <MOB>s
-- getegged.golem.* - Allows capturing of all golem mobs
+# Permissions
 
-\<MOB> must be all capitalized E.G. getegged.animal.SHEEP or getegged.monster.ZOMBIE
+GetEgged uses a permission-based system to control which mobs players can capture.
+
+## Core Permissions
+
+- **`getegged.get`**  
+  Allows use of the `/getegged get` command to obtain the capture item.
+
+---
+
+## Animal Permissions
+
+- **`getegged.animal.<MOB>`**  
+  Allows capturing a specific animal mob.  
+  Example:
+**`getegged.animal.SHEEP`**
+
+- **`getegged.animal.*`**  
+Allows capturing **all** animal mobs.
+
+---
+
+## Monster Permissions
+
+- **`getegged.monster.<MOB>`**  
+Allows capturing a specific monster mob.  
+Example:
+**`getegged.monster.ZOMBIE`**
+
+
+- **`getegged.monster.*`**  
+Allows capturing **all** monster mobs.
+
+---
+
+## Golem Permissions
+
+- **`getegged.golem.<MOB>`**  
+Allows capturing a specific golem mob.  
+Example:
+**`getegged.golem.IRON_GOLEM`**
+
+
+- **`getegged.golem.*`**  
+Allows capturing **all** golem mobs.
+
+---
+
+## Notes
+
+- `<MOB>` **must be fully capitalized**  
+(Matches Bukkit `EntityType` names)
+
+- Examples:
+
+***
+**`getegged.animal.PIG
+getegged.monster.SKELETON
+getegged.golem.SNOW_GOLEM`**
+***
+
+***
