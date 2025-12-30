@@ -24,11 +24,6 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 - CAMEL (speed, jump)
 
-- SNIFFER
-
-- STRIDER
-
-- ARMADILLO
 
 ### Horses & Llamas
 
@@ -48,8 +43,6 @@ _ LLAMA (speed, jump, color, strength)
 
 - PARROT (variant)
 
-- OCELOT
-
 ### Wild & Ambient Animals
 
 - FOX (type)
@@ -64,11 +57,29 @@ _ LLAMA (speed, jump, color, strength)
 
 - BAT
 
+- SNIFFER
+
+- STRIDER
+
+- ARMADILLO
+
 - BEE
+
+- OCELOT
+
+### Water Mobs
 
 - DOLPHIN
 
 - SQUID
+
+- COD
+
+- TROPICAL FISH
+
+- SALMON
+
+- GLOW_SQUID
 
 ---
 
