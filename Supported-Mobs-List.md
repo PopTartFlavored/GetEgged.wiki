@@ -81,6 +81,10 @@ _ LLAMA (speed, jump, color, strength)
 
 - GLOW_SQUID
 
+- PUFFERFISH
+
+- TADPOLE
+
 ---
 
 ## Monsters
