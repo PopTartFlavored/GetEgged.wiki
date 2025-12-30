@@ -25,7 +25,7 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 ### Horses & Llamas
 
-_ HORSE (speed, jump, color, style)
+- HORSE (speed, jump, color, style)
 
 - DONKEY (speed, jump)
 
