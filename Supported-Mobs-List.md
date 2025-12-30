@@ -6,33 +6,68 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 ## Animals
 
+###Farm & Common Animals
+
 - SHEEP (color, sheared)
+
 - COW
+
 - MOOSHROOM
+
 - PIG (variant)
+
 - CHICKEN (variant)
-- HORSE (speed, jump, color, style)
-- DONKEY (speed, jump)
-- MULE (speed, jump)
-- LLAMA (speed, jump, color, strength)
-- CAT (tamed state, collar color, variant)
-- WOLF (tamed state, collar color, variant)
+
 - RABBIT (variant)
-- FOX (type)
-- FROG (variant)
-- AXOLOTL (variant)
+
 - GOAT (missing horns)
+
 - CAMEL (speed, jump)
+
 - SNIFFER
+
 - STRIDER
+
 - ARMADILLO
-- BAT
-- BEE
-- DOLPHIN
-- OCELOT
-- PANDA (main gene, hidden gene)
+
+###Horses & Llamas
+
+_ HORSE (speed, jump, color, style)
+
+- DONKEY (speed, jump)
+
+- MULE (speed, jump)
+
+_ LLAMA (speed, jump, color, strength)
+
+###Tameable Animals
+
+- CAT (tamed state, collar color, variant)
+
+- WOLF (tamed state, collar color, variant)
+
 - PARROT (variant)
+
+- OCELOT
+
+###Wild & Ambient Animals
+
+- FOX (type)
+
+- FROG (variant)
+
+- AXOLOTL (variant)
+
+- PANDA (main gene, hidden gene)
+
 - POLAR_BEAR
+
+- BAT
+
+- BEE
+
+- DOLPHIN
+
 - SQUID
 
 ---
