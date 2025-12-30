@@ -22,8 +22,6 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 - GOAT (missing horns)
 
-- CAMEL (speed, jump)
-
 
 ### Horses & Llamas
 
@@ -33,7 +31,9 @@ _ HORSE (speed, jump, color, style)
 
 - MULE (speed, jump)
 
-_ LLAMA (speed, jump, color, strength)
+- LLAMA (speed, jump, color, strength)
+
+- CAMEL (speed, jump)
 
 ### Tameable Animals
 
