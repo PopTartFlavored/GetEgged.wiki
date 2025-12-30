@@ -6,7 +6,7 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 ## Animals
 
-###Farm & Common Animals
+### Farm & Common Animals
 
 - SHEEP (color, sheared)
 
@@ -30,7 +30,7 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 - ARMADILLO
 
-###Horses & Llamas
+### Horses & Llamas
 
 _ HORSE (speed, jump, color, style)
 
@@ -40,7 +40,7 @@ _ HORSE (speed, jump, color, style)
 
 _ LLAMA (speed, jump, color, strength)
 
-###Tameable Animals
+### Tameable Animals
 
 - CAT (tamed state, collar color, variant)
 
@@ -50,7 +50,7 @@ _ LLAMA (speed, jump, color, strength)
 
 - OCELOT
 
-###Wild & Ambient Animals
+### Wild & Ambient Animals
 
 - FOX (type)
 
