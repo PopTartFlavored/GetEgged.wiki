@@ -31,7 +31,7 @@ GetEgged supports capturing many vanilla mobs while preserving important data su
 
 - MULE (speed, jump)
 
-- LLAMA (speed, jump, color, strength)
+- LLAMA (color, strength)
 
 - CAMEL (speed, jump)
 
