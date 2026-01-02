@@ -6,6 +6,8 @@ GetEgged uses a permission-based system to control which mobs players can captur
 
 - **`getegged.get`**  
   Allows use of the `/getegged get` command to obtain the capture item.
+- **`getegged.give`**  
+   Allows use of the `/getegged give <player>` command to give the capture item to another player.
 
 ---
 
