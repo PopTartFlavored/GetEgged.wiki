@@ -56,10 +56,14 @@ Allows capturing **all** golem mobs.
 
 - Examples:
 
-***
-**`getegged.animal.PIG
-getegged.monster.SKELETON
-getegged.golem.SNOW_GOLEM`**
-***
+**`getegged.animal.PIG`,
+`getegged.monster.SKELETON`,
+`getegged.golem.SNOW_GOLEM`**
 
+---
+
+## Admin Permissions
+
+-**`getegged.reload`**  
+    Allows use of `/getegged reload` command to reload the config file.
 ***
