@@ -1,5 +1,3 @@
-# Permissions
-
 GetEgged uses a permission-based system to control which mobs players can egg.
 
 ## Core Permissions
