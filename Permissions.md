@@ -52,7 +52,7 @@ Allows egging **all** golem mobs.
 ## Villager Permissions
 
 - **`getegged.villager.<MOB>`**  
-Allows egging a specific villager type. (VILLAGER and WANDERING_VILLAGER)  
+Allows egging a specific villager type. (VILLAGER and WANDERING_TRADER)  
 Example:  
 **`getegged.villager.VILLAGER`**
 
