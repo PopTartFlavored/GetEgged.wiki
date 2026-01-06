@@ -1,5 +1,3 @@
-# Configuration
-
 GetEgged is fully configurable via its `config.yml` file. Below is a breakdown of the key settings available in version 0.9.
 
 > ⚠️ **Note:** All changes to the config require a `/getegged reload` to take effect.  
