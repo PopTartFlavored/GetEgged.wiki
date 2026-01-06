@@ -1,51 +1,64 @@
 # Permissions
 
-GetEgged uses a permission-based system to control which mobs players can capture.
+GetEgged uses a permission-based system to control which mobs players can egg.
 
 ## Core Permissions
 
 - **`getegged.get`**  
-  Allows use of the `/getegged get` command to obtain the capture item.
+  Allows use of the `/getegged get` command to obtain the egging tool.
 - **`getegged.give`**  
-   Allows use of the `/getegged give <player>` command to give the capture item to another player.
+   Allows use of the `/getegged give <player>` command to give the egging tool to another player.
 
 ---
 
 ## Animal Permissions
 
 - **`getegged.animal.<MOB>`**  
-  Allows capturing a specific animal mob.  
+  Allows egging a specific animal mob.  
   Example:
 **`getegged.animal.SHEEP`**
 
 - **`getegged.animal.*`**  
-Allows capturing **all** animal mobs.
+Allows egging **all** animal mobs.
 
 ---
 
 ## Monster Permissions
 
 - **`getegged.monster.<MOB>`**  
-Allows capturing a specific monster mob.  
+Allows egging a specific monster mob.  
 Example:
 **`getegged.monster.ZOMBIE`**
 
 
 - **`getegged.monster.*`**  
-Allows capturing **all** monster mobs.
+Allows egging **all** monster mobs.
 
 ---
 
 ## Golem Permissions
 
 - **`getegged.golem.<MOB>`**  
-Allows capturing a specific golem mob.  
+Allows egging a specific golem mob.  
 Example:
 **`getegged.golem.IRON_GOLEM`**
 
 
 - **`getegged.golem.*`**  
-Allows capturing **all** golem mobs.
+Allows egging **all** golem mobs.
+
+---
+
+## Villager Permissions
+
+- **`getegged.villager.<MOB>`**  
+Allows egging a specific villager type. (VILLAGER and WANDERING_VILLAGER)  
+Example:  
+**`getegged.villager.VILLAGER`**
+
+
+- **`getegged.villager.*`**  
+Allows egging **all** villager types.
 
 ---
 
@@ -62,8 +75,21 @@ Allows capturing **all** golem mobs.
 
 ---
 
+## Bypass Permissions
+
+- **`getegged.tamed`**  
+Allows egging of other player's tamed entities
+
+- **`getegged.economybypass`**  
+Allows bypass of economy withdraws when egging an entity
+
+- **`getegged.usagebypass`**  
+Allows bypass of egging tool usage/consumption
+
+---
+
 ## Admin Permissions
 
--**`getegged.reload`**  
-    Allows use of `/getegged reload` command to reload the config file.
+- **`getegged.reload`**  
+Allows use of `/getegged reload` command to reload the config file.
 ***
